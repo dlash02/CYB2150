@@ -1,0 +1,611 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="D2L_39605" xmlns:d2l_2p0="http://desire2learn.com/xsd/d2lcp_v2p0" xmlns:scorm_1p2="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns="http://www.imsglobal.org/xsd/imscp_v1p1">
+    <metadata>
+        <imsmd:lom>
+            <imsmd:general>
+                <imsmd:title>
+                    <imsmd:langstring xml:lang="en-us">CYB 2810 01 RU 25/FA: ST: Java Prgm Essen for CYB</imsmd:langstring>
+                </imsmd:title>
+                <imsmd:keyword>
+                    <imsmd:langstring xml:lang="en-us">of_CYB281001RU25/FA</imsmd:langstring>
+                </imsmd:keyword>
+                <imsmd:language>en-us</imsmd:language>
+            </imsmd:general>
+        </imsmd:lom>
+    </metadata>
+    <organizations default="d2l_orgs">
+        <organization identifier="d2l_org">
+            <item identifier="969749" identifierref="RES_CONTENT_969749" d2l_2p0:id="1" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-225203" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 1 (8/25 - 8/29)</title>
+                <item identifier="1027873" identifierref="RES_CONTENT_1027873" d2l_2p0:id="2" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-271092" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Google Forms</title>
+                </item>
+                <item identifier="1023663" identifierref="RES_CONTENT_1023663" d2l_2p0:id="3" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-265334" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Zoom</title>
+                </item>
+                <item identifier="1014425" identifierref="RES_CONTENT_1014425" d2l_2p0:id="4" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-255260" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>codeshare</title>
+                </item>
+                <item identifier="1022583" identifierref="RES_CONTENT_1022583" d2l_2p0:id="5" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-263736" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Online Bash</title>
+                </item>
+                <item identifier="998591" identifierref="RES_CONTENT_998591" d2l_2p0:id="6" isvisible="False" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-251220" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>ReplIt</title>
+                </item>
+                <item identifier="991917" identifierref="RES_CONTENT_991917" d2l_2p0:id="7" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245606" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>CYB 2810 GitHub</title>
+                </item>
+                <item identifier="969750" identifierref="RES_CONTENT_969750" d2l_2p0:id="8" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-225204" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>CYB 2810-01 J Reyes Fa 25</title>
+                </item>
+                <item identifier="970135" identifierref="RES_CONTENT_970135" d2l_2p0:id="9" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-225487" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>IntelliJ Installation Procedure</title>
+                </item>
+                <item identifier="971012" identifierref="RES_CONTENT_971012" d2l_2p0:id="10" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-225797" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>CYB 2810 Schedule</title>
+                </item>
+                <item identifier="971013" identifierref="RES_CONTENT_971013" d2l_2p0:id="11" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-225798" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Introduction to Programming Using Java</title>
+                </item>
+                <item identifier="985125" identifierref="RES_CONTENT_985125" d2l_2p0:id="12" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-236928" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>pretest CYB 2810</title>
+                </item>
+                <item identifier="981484" identifierref="RES_CONTENT_981484" d2l_2p0:id="13" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-233534" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>PowerPoint</title>
+                    <item identifier="981489" identifierref="RES_CONTENT_981489" d2l_2p0:id="14" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-233539" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>01 Basic_Java_Application</title>
+                    </item>
+                    <item identifier="983810" identifierref="RES_CONTENT_983810" d2l_2p0:id="15" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-235615" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>02 Variables_and_Primitive_Types</title>
+                    </item>
+                    <item identifier="983811" identifierref="RES_CONTENT_983811" d2l_2p0:id="16" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-235616" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>03 Strings_Classes_Objects_Subroutines</title>
+                    </item>
+                </item>
+                <item identifier="991428" identifierref="RES_CONTENT_991428" d2l_2p0:id="17" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245072" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Exercises w/ answers</title>
+                    <item identifier="991429" identifierref="RES_CONTENT_991429" d2l_2p0:id="18" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245073" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Mini Labs Java Basics Class Objects</title>
+                    </item>
+                </item>
+            </item>
+            <item identifier="975348" identifierref="RES_CONTENT_975348" d2l_2p0:id="19" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-227976" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 2 (9/1 - 9/5)</title>
+                <item identifier="985899" identifierref="RES_CONTENT_985899" d2l_2p0:id="20" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-237829" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>01 Formatted_output_and_input</title>
+                </item>
+                <item identifier="985900" identifierref="RES_CONTENT_985900" d2l_2p0:id="21" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-237830" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>02 Operators</title>
+                </item>
+                <item identifier="991450" identifierref="RES_CONTENT_991450" d2l_2p0:id="22" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245098" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Exercises w/ answers</title>
+                    <item identifier="991451" identifierref="RES_CONTENT_991451" d2l_2p0:id="23" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245100" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Mini-Labs Java Basics, Formatting Logic</title>
+                    </item>
+                    <item identifier="991492" identifierref="RES_CONTENT_991492" d2l_2p0:id="24" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245144" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>2.5 Expressions Discussions</title>
+                    </item>
+                </item>
+            </item>
+            <item identifier="988051" identifierref="RES_CONTENT_988051" d2l_2p0:id="25" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-240877" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 3 (9/8 - 9/12)</title>
+                <item identifier="991493" identifierref="RES_CONTENT_991493" d2l_2p0:id="26" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245145" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Exercises w/ answers</title>
+                    <item identifier="991755" identifierref="RES_CONTENT_991755" d2l_2p0:id="27" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245482" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>2.5 Expressions Discussions</title>
+                    </item>
+                    <item identifier="991497" identifierref="RES_CONTENT_991497" d2l_2p0:id="28" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245149" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>2.5 Relational Operators Exercises</title>
+                    </item>
+                    <item identifier="993791" identifierref="RES_CONTENT_993791" d2l_2p0:id="29" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-248551" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Week 3 Friday Exercises with Answers</title>
+                    </item>
+                </item>
+            </item>
+            <item identifier="991754" identifierref="RES_CONTENT_991754" d2l_2p0:id="30" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-245481" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 4 (9/15 - 9/19)</title>
+                <item identifier="993792" identifierref="RES_CONTENT_993792" d2l_2p0:id="31" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-248552" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Exercises with Answers</title>
+                    <item identifier="993787" identifierref="RES_CONTENT_993787" d2l_2p0:id="32" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-248547" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Conditional Discussions Ex with Answers</title>
+                    </item>
+                    <item identifier="993836" identifierref="RES_CONTENT_993836" d2l_2p0:id="33" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-248622" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Practice Quiz 2 with Answers</title>
+                    </item>
+                </item>
+            </item>
+            <item identifier="993838" identifierref="RES_CONTENT_993838" d2l_2p0:id="34" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-248647" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 5 (9/22 - 9/26)</title>
+                <item identifier="999646" identifierref="RES_CONTENT_999646" d2l_2p0:id="35" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-251380" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Input Validation and others</title>
+                </item>
+                <item identifier="1010376" identifierref="RES_CONTENT_1010376" d2l_2p0:id="36" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-252519" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Nested for loop</title>
+                </item>
+                <item identifier="1010254" identifierref="RES_CONTENT_1010254" d2l_2p0:id="37" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-252464" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Defensive Programming and Exception Handling</title>
+                </item>
+            </item>
+            <item identifier="1011342" identifierref="RES_CONTENT_1011342" d2l_2p0:id="38" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-253566" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 6 (9/29 - 10/3)</title>
+                <item identifier="1011343" identifierref="RES_CONTENT_1011343" d2l_2p0:id="39" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-253567" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Defensive Programming and Exception Handling</title>
+                </item>
+                <item identifier="1012272" identifierref="RES_CONTENT_1012272" d2l_2p0:id="40" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-254916" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Quiz 3 Review</title>
+                    <item identifier="1012275" identifierref="RES_CONTENT_1012275" d2l_2p0:id="41" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-254919" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Switch Exercises w answers</title>
+                    </item>
+                    <item identifier="1012282" identifierref="RES_CONTENT_1012282" d2l_2p0:id="42" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-254927" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Basic Loops Exercises w answers</title>
+                    </item>
+                    <item identifier="1012285" identifierref="RES_CONTENT_1012285" d2l_2p0:id="43" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-254930" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>More Loop Exercises w answers</title>
+                    </item>
+                    <item identifier="1012292" identifierref="RES_CONTENT_1012292" d2l_2p0:id="44" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-254939" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Def Prog and Excep Handl Ex w answers</title>
+                    </item>
+                    <item identifier="1012294" identifierref="RES_CONTENT_1012294" d2l_2p0:id="45" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-254945" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Secure Coding Exercises w answers</title>
+                    </item>
+                </item>
+            </item>
+            <item identifier="1015617" identifierref="RES_CONTENT_1015617" d2l_2p0:id="46" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-256805" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 7 (10/6 - 10/10)</title>
+            </item>
+            <item identifier="1019042" identifierref="RES_CONTENT_1019042" d2l_2p0:id="47" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260033" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 08 (10/13 - 10/15)</title>
+                <item identifier="1019043" identifierref="RES_CONTENT_1019043" d2l_2p0:id="48" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260035" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Midterm Review</title>
+                    <item identifier="1019153" identifierref="RES_CONTENT_1019153" d2l_2p0:id="49" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260157" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Midterm Review</title>
+                    </item>
+                    <item identifier="1019058" identifierref="RES_CONTENT_1019058" d2l_2p0:id="50" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260051" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>2.5 Expressions Discussions.docx</title>
+                    </item>
+                    <item identifier="1019065" identifierref="RES_CONTENT_1019065" d2l_2p0:id="51" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260058" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>2.5 Relational Operators Exercises</title>
+                    </item>
+                    <item identifier="1019061" identifierref="RES_CONTENT_1019061" d2l_2p0:id="52" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260054" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Week 3 Friday Exercises with Answers.docx</title>
+                    </item>
+                    <item identifier="1019056" identifierref="RES_CONTENT_1019056" d2l_2p0:id="53" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260049" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Conditional Discussions Ex with Answers.docx</title>
+                    </item>
+                    <item identifier="1019057" identifierref="RES_CONTENT_1019057" d2l_2p0:id="54" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260050" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Practice Quiz 2 with Answers.docx</title>
+                    </item>
+                    <item identifier="1019048" identifierref="RES_CONTENT_1019048" d2l_2p0:id="55" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260040" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Basic Loops Exercises w answers.docx</title>
+                    </item>
+                    <item identifier="1019050" identifierref="RES_CONTENT_1019050" d2l_2p0:id="56" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260042" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>More Loop Exercises w answers.docx</title>
+                    </item>
+                    <item identifier="1019046" identifierref="RES_CONTENT_1019046" d2l_2p0:id="57" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260038" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Switch Exercises w answers.docx</title>
+                    </item>
+                    <item identifier="1019052" identifierref="RES_CONTENT_1019052" d2l_2p0:id="58" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260044" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Def Prog and Excep Handl Ex w answers.docx</title>
+                    </item>
+                    <item identifier="1019053" identifierref="RES_CONTENT_1019053" d2l_2p0:id="59" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-260045" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Secure Coding Exercises w answers.docx</title>
+                    </item>
+                </item>
+            </item>
+            <item identifier="1023548" identifierref="RES_CONTENT_1023548" d2l_2p0:id="60" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-265189" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 09 (10/20 - 10/24)</title>
+                <item identifier="1024328" identifierref="RES_CONTENT_1024328" d2l_2p0:id="61" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-266372" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Useful Bash Commands</title>
+                </item>
+                <item identifier="1018103" identifierref="RES_CONTENT_1018103" d2l_2p0:id="62" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-259040" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Bash Command Cheat Sheet</title>
+                </item>
+                <item identifier="1018104" identifierref="RES_CONTENT_1018104" d2l_2p0:id="63" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-259043" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Environment Variables in Bash</title>
+                </item>
+                <item identifier="1017646" identifierref="RES_CONTENT_1017646" d2l_2p0:id="64" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-258885" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Nano Editing Guide</title>
+                </item>
+                <item identifier="1015618" identifierref="RES_CONTENT_1015618" d2l_2p0:id="65" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-256806" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>01 Scripting</title>
+                </item>
+                <item identifier="1017661" identifierref="RES_CONTENT_1017661" d2l_2p0:id="66" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-258905" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Using grep and Regular Expressions</title>
+                </item>
+            </item>
+            <item identifier="1024995" identifierref="RES_CONTENT_1024995" d2l_2p0:id="67" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-267361" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 10 (10/27 - 10/31)</title>
+                <item identifier="1025574" identifierref="RES_CONTENT_1025574" d2l_2p0:id="68" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-268136" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Symmetric Encryption</title>
+                    <item identifier="1024999" identifierref="RES_CONTENT_1024999" d2l_2p0:id="69" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-267365" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>01 Cipher Introduction</title>
+                    </item>
+                    <item identifier="1024996" identifierref="RES_CONTENT_1024996" d2l_2p0:id="70" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-267362" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>02 ASCII</title>
+                    </item>
+                    <item identifier="1025627" identifierref="RES_CONTENT_1025627" d2l_2p0:id="71" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-268214" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>03 Frequency Analysis</title>
+                    </item>
+                    <item identifier="1024997" identifierref="RES_CONTENT_1024997" d2l_2p0:id="72" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-267363" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>04 Vigenère Cipher</title>
+                    </item>
+                    <item identifier="1024998" identifierref="RES_CONTENT_1024998" d2l_2p0:id="73" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-267364" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>05 Symmetric vs. Asymmetric Encryption</title>
+                    </item>
+                </item>
+                <item identifier="1025575" identifierref="RES_CONTENT_1025575" d2l_2p0:id="74" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-268137" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Bash Commands Exercises 1 w answers</title>
+                </item>
+                <item identifier="1025576" identifierref="RES_CONTENT_1025576" d2l_2p0:id="75" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-268138" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Bash Scripting Exercises 1 w answers</title>
+                </item>
+                <item identifier="1026125" identifierref="RES_CONTENT_1026125" d2l_2p0:id="76" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-268930" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Symmetric Encryption Exercise 1 w answers</title>
+                </item>
+                <item identifier="1026184" identifierref="RES_CONTENT_1026184" d2l_2p0:id="77" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-269038" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Virtual Box</title>
+                    <item identifier="1026187" identifierref="RES_CONTENT_1026187" d2l_2p0:id="78" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-269041" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Virtualbox Ubuntu for Windows 11 (x86-64)</title>
+                    </item>
+                </item>
+            </item>
+            <item identifier="1026640" identifierref="RES_CONTENT_1026640" d2l_2p0:id="79" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-269419" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 11 (11/3 - 11/7)</title>
+                <item identifier="1027288" identifierref="RES_CONTENT_1027288" d2l_2p0:id="80" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-270150" description="" completion_type="2" date_end="2025-11-06T05:59:59" d2l_2p0:ai_human_origin="0">
+                    <title>01 Vignere Cipher</title>
+                </item>
+                <item identifier="1027289" identifierref="RES_CONTENT_1027289" d2l_2p0:id="81" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-270151" description="" completion_type="2" date_end="2025-11-06T05:59:59" d2l_2p0:ai_human_origin="0">
+                    <title>02 Kasiski Method</title>
+                </item>
+            </item>
+            <item identifier="1029169" identifierref="RES_CONTENT_1029169" d2l_2p0:id="82" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-272540" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 12 (11/10 - 11/14)</title>
+                <item identifier="1028712" identifierref="RES_CONTENT_1028712" d2l_2p0:id="83" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-271983" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>AES</title>
+                    <item identifier="1029171" identifierref="RES_CONTENT_1029171" d2l_2p0:id="84" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-272543" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Decimal to Binary to Hexadecimal</title>
+                    </item>
+                    <item identifier="1028720" identifierref="RES_CONTENT_1028720" d2l_2p0:id="85" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-271991" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>encrypted</title>
+                    </item>
+                    <item identifier="1029206" identifierref="RES_CONTENT_1029206" d2l_2p0:id="86" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-272595" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>01 AES Overview</title>
+                    </item>
+                    <item identifier="1029207" identifierref="RES_CONTENT_1029207" d2l_2p0:id="87" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-272596" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>02 Basics of AES</title>
+                    </item>
+                    <item identifier="1029208" identifierref="RES_CONTENT_1029208" d2l_2p0:id="88" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-272597" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>03 Initial Transformation</title>
+                    </item>
+                    <item identifier="1029201" identifierref="RES_CONTENT_1029201" d2l_2p0:id="89" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-272590" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>04 AES Discussion Exercise 1</title>
+                    </item>
+                    <item identifier="1029810" identifierref="RES_CONTENT_1029810" d2l_2p0:id="90" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-273468" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>05 SubBytes Transformation</title>
+                    </item>
+                    <item identifier="1029203" identifierref="RES_CONTENT_1029203" d2l_2p0:id="91" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-272592" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>06 ShiftRows Transformation</title>
+                    </item>
+                    <item identifier="1029204" identifierref="RES_CONTENT_1029204" d2l_2p0:id="92" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-272593" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>07 MixColumns</title>
+                    </item>
+                    <item identifier="1029205" identifierref="RES_CONTENT_1029205" d2l_2p0:id="93" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-272594" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>08 AddRoundKey</title>
+                    </item>
+                    <item identifier="1029818" identifierref="RES_CONTENT_1029818" d2l_2p0:id="94" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-273478" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>09 Key Expansion</title>
+                    </item>
+                    <item identifier="1029819" identifierref="RES_CONTENT_1029819" d2l_2p0:id="95" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-273479" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>10 Initialization Vector</title>
+                    </item>
+                </item>
+                <item identifier="1030750" identifierref="RES_CONTENT_1030750" d2l_2p0:id="96" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-274250" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Asymmetric Encryption</title>
+                    <item identifier="1030751" identifierref="RES_CONTENT_1030751" d2l_2p0:id="97" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-274251" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>01 Asymmetric Encryption</title>
+                    </item>
+                    <item identifier="1031514" identifierref="RES_CONTENT_1031514" d2l_2p0:id="98" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-275141" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>02 Asymmetric and Symmetric Encryption</title>
+                    </item>
+                </item>
+            </item>
+            <item identifier="1031454" identifierref="RES_CONTENT_1031454" d2l_2p0:id="99" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-275017" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 13 (11/17 - 11/21)</title>
+                <item identifier="1031479" identifierref="RES_CONTENT_1031479" d2l_2p0:id="100" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-275047" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>01 SHA</title>
+                </item>
+                <item identifier="1032858" identifierref="RES_CONTENT_1032858" d2l_2p0:id="101" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-276443" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>02 Digital Signature</title>
+                </item>
+                <item identifier="1032412" identifierref="RES_CONTENT_1032412" d2l_2p0:id="102" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-275874" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>03 Message Authentication Code</title>
+                </item>
+                <item identifier="1032859" identifierref="RES_CONTENT_1032859" d2l_2p0:id="103" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-276444" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>04 Rainbow Table and Salting</title>
+                </item>
+                <item identifier="1032696" identifierref="RES_CONTENT_1032696" d2l_2p0:id="104" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-276214" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Discussion Answers</title>
+                    <item identifier="1032697" identifierref="RES_CONTENT_1032697" d2l_2p0:id="105" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-276215" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>AES Exercise Answers</title>
+                    </item>
+                    <item identifier="1032700" identifierref="RES_CONTENT_1032700" d2l_2p0:id="106" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-276218" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>02 Asymmetric and Symmetric Encryption Answers</title>
+                    </item>
+                    <item identifier="1032701" identifierref="RES_CONTENT_1032701" d2l_2p0:id="107" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-276219" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Initialization Vector Answers</title>
+                    </item>
+                    <item identifier="1032699" identifierref="RES_CONTENT_1032699" d2l_2p0:id="108" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-276217" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>SHA Answers</title>
+                    </item>
+                    <item identifier="1032698" identifierref="RES_CONTENT_1032698" d2l_2p0:id="109" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-276216" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Digital Signature Answers</title>
+                    </item>
+                </item>
+            </item>
+            <item identifier="1034304" identifierref="RES_CONTENT_1034304" d2l_2p0:id="110" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-277546" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 14 (11/24 - 11/28)</title>
+                <item identifier="1034309" identifierref="RES_CONTENT_1034309" d2l_2p0:id="111" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-277552" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>01 How Secure Channels Are Implemented in Real Systems</title>
+                </item>
+                <item identifier="1034310" identifierref="RES_CONTENT_1034310" d2l_2p0:id="112" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-277553" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>02 TLS Module</title>
+                </item>
+                <item identifier="1034306" identifierref="RES_CONTENT_1034306" d2l_2p0:id="113" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-277549" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>03 Wireshark Installation</title>
+                </item>
+                <item identifier="1034307" identifierref="RES_CONTENT_1034307" d2l_2p0:id="114" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-277550" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>04 Labs - TLS</title>
+                </item>
+                <item identifier="1034308" identifierref="RES_CONTENT_1034308" d2l_2p0:id="115" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-277551" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>05 Java Cryptography Architecture</title>
+                </item>
+            </item>
+            <item identifier="1041479" identifierref="RES_CONTENT_1041479" d2l_2p0:id="116" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-280912" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                <title>Week 15 (12/1 - 12/5)</title>
+                <item identifier="1041480" identifierref="RES_CONTENT_1041480" d2l_2p0:id="117" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-280913" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Course Evaluation Link</title>
+                </item>
+                <item identifier="1042516" identifierref="RES_CONTENT_1042516" d2l_2p0:id="118" isvisible="False" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281542" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>CSC 2810 Dec 5</title>
+                </item>
+                <item identifier="1042430" identifierref="RES_CONTENT_1042430" d2l_2p0:id="119" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281424" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Finals Review 1</title>
+                    <item identifier="1042435" identifierref="RES_CONTENT_1042435" d2l_2p0:id="120" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281429" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>01 2.5 Expressions Discussions</title>
+                    </item>
+                    <item identifier="1042436" identifierref="RES_CONTENT_1042436" d2l_2p0:id="121" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281430" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>02 2.5 Relational Operators Exercises - Copy (1)</title>
+                    </item>
+                    <item identifier="1042437" identifierref="RES_CONTENT_1042437" d2l_2p0:id="122" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281431" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>03 Week 3 Friday Exercises with Answers</title>
+                    </item>
+                    <item identifier="1042438" identifierref="RES_CONTENT_1042438" d2l_2p0:id="123" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281432" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>04 Conditional Discussions Ex with Answers</title>
+                    </item>
+                    <item identifier="1042439" identifierref="RES_CONTENT_1042439" d2l_2p0:id="124" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281433" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>05 Practice Quiz 2 with Answers</title>
+                    </item>
+                    <item identifier="1042440" identifierref="RES_CONTENT_1042440" d2l_2p0:id="125" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281434" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>06 Basic Loops Exercises w answers</title>
+                    </item>
+                    <item identifier="1042441" identifierref="RES_CONTENT_1042441" d2l_2p0:id="126" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281435" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>07 More Loop Exercises w answers</title>
+                    </item>
+                    <item identifier="1042431" identifierref="RES_CONTENT_1042431" d2l_2p0:id="127" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281425" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>08 Switch Exercises w answers</title>
+                    </item>
+                    <item identifier="1042432" identifierref="RES_CONTENT_1042432" d2l_2p0:id="128" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281426" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>09 Def Prog and Excep Handl Ex w answers</title>
+                    </item>
+                    <item identifier="1042433" identifierref="RES_CONTENT_1042433" d2l_2p0:id="129" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281427" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>10 Secure Coding Exercises w answers</title>
+                    </item>
+                    <item identifier="1042434" identifierref="RES_CONTENT_1042434" d2l_2p0:id="130" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281428" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>Midterm Review</title>
+                    </item>
+                </item>
+                <item identifier="1042442" identifierref="RES_CONTENT_1042442" d2l_2p0:id="131" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281436" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                    <title>Finals Review 2</title>
+                    <item identifier="1042445" identifierref="RES_CONTENT_1042445" d2l_2p0:id="132" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281439" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>01 Symmetric Encryption Answers</title>
+                    </item>
+                    <item identifier="1042452" identifierref="RES_CONTENT_1042452" d2l_2p0:id="133" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281446" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>02 Vigenere and Kasiski Answers</title>
+                    </item>
+                    <item identifier="1042447" identifierref="RES_CONTENT_1042447" d2l_2p0:id="134" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281441" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>03 AES Answers</title>
+                    </item>
+                    <item identifier="1042448" identifierref="RES_CONTENT_1042448" d2l_2p0:id="135" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281442" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>04 Initialization Vector Answers</title>
+                    </item>
+                    <item identifier="1042449" identifierref="RES_CONTENT_1042449" d2l_2p0:id="136" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281443" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>05 Asymmetric and Symmetric Encryption Answers</title>
+                    </item>
+                    <item identifier="1042450" identifierref="RES_CONTENT_1042450" d2l_2p0:id="137" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281444" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>06 SHA and Birthday Paradox Answers</title>
+                    </item>
+                    <item identifier="1042451" identifierref="RES_CONTENT_1042451" d2l_2p0:id="138" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281445" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>07 Digital Signature Answers</title>
+                    </item>
+                    <item identifier="1042453" identifierref="RES_CONTENT_1042453" d2l_2p0:id="139" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281447" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>08 Message Authentication Code Answers</title>
+                    </item>
+                    <item identifier="1042454" identifierref="RES_CONTENT_1042454" d2l_2p0:id="140" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281448" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>09 Rainbow Table and Salting Answers</title>
+                    </item>
+                    <item identifier="1042466" identifierref="RES_CONTENT_1042466" d2l_2p0:id="141" d2l_2p0:resource_code="667EC752-705D-4FEB-B0F6-54EE2316DD2C-281474" description="" completion_type="2" d2l_2p0:ai_human_origin="0">
+                        <title>CSC 2810 Dec 5 Review</title>
+                    </item>
+                </item>
+            </item>
+        </organization>
+    </organizations>
+    <resources>
+        <resource identifier="5526e899-0127-42d9-90b1-b4b6ccffce08" type="webcontent" d2l_2p0:material_type="orgunitconfig" d2l_2p0:link_target="" href="orgunitconfig\orgunitconfig.xml" title="" />
+        <resource identifier="RES_CONTENT_969749" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1027873" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLSddOhpZlG4_EXoZ-24fqa3LykEeWdZgPOSac7gfpBYgGBK2pA/viewform?usp=header" title="" />
+        <resource identifier="RES_CONTENT_1023663" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://aurora.zoom.us/j/5957566078" title="" />
+        <resource identifier="RES_CONTENT_1014425" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://codeshare.io/G8vQAA" title="" />
+        <resource identifier="RES_CONTENT_1022583" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://www.pythonanywhere.com/" title="" />
+        <resource identifier="RES_CONTENT_998591" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://replit.com/join/apdgefnoeg-joannes630" title="" />
+        <resource identifier="RES_CONTENT_991917" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://github.com/joannes630/AU/tree/main/CYB%202810%20GitHub" title="" />
+        <resource identifier="RES_CONTENT_969750" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="CYB 2810-01 J Reyes Fa 25.docx" title="" />
+        <resource identifier="RES_CONTENT_970135" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="IntelliJ Installation Procedure.docx" title="" />
+        <resource identifier="RES_CONTENT_971012" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://github.com/joannes630/AU/blob/main/CYB%202810%20GitHub/CYB%202810%20Calendar.md?plain=1" title="" />
+        <resource identifier="RES_CONTENT_971013" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://math.hws.edu/javanotes/" title="" />
+        <resource identifier="RES_CONTENT_985125" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="pretest CYB 2810.docx" title="" />
+        <resource identifier="RES_CONTENT_981484" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_981489" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 Basic_Java_Application.pptx" title="" />
+        <resource identifier="RES_CONTENT_983810" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 Variables_and_Primitive_Types.pptx" title="" />
+        <resource identifier="RES_CONTENT_983811" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="03 Strings_Classes_Objects_Subroutines.pptx" title="" />
+        <resource identifier="RES_CONTENT_991428" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_991429" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Mini Labs Java Basics Class Objects - Copy.docx" title="" />
+        <resource identifier="RES_CONTENT_975348" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_985899" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 Formatted_output_and_input.pptx" title="" />
+        <resource identifier="RES_CONTENT_985900" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 Operators.pptx" title="" />
+        <resource identifier="RES_CONTENT_991450" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_991451" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Mini-Labs Java Basics, Formatting Logic - Copy.docx" title="" />
+        <resource identifier="RES_CONTENT_991492" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="2.5 Expressions Discussions - Copy.docx" title="" />
+        <resource identifier="RES_CONTENT_988051" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_991493" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_991755" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="2.5 Expressions Discussions.docx" title="" />
+        <resource identifier="RES_CONTENT_991497" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="2.5 Relational Operators Exercises - Copy.docx" title="" />
+        <resource identifier="RES_CONTENT_993791" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Week 3 Friday Exercises with Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_991754" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_993792" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_993787" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Conditional Discussions Ex with Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_993836" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Practice Quiz 2 with Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_993838" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_999646" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Input Validation and others.pptx" title="" />
+        <resource identifier="RES_CONTENT_1010376" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Nested for loop.pptx" title="" />
+        <resource identifier="RES_CONTENT_1010254" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Defensive Programming and Exception Handling.pptx" title="" />
+        <resource identifier="RES_CONTENT_1011342" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1011343" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Defensive Programming and Exception Handling - Copy.pptx" title="" />
+        <resource identifier="RES_CONTENT_1012272" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1012275" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Switch Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1012282" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Basic Loops Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1012285" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="More Loop Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1012292" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Def Prog and Excep Handl Ex w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1012294" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Secure Coding Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1015617" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1019042" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1019043" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1019153" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Midterm Review.docx" title="" />
+        <resource identifier="RES_CONTENT_1019058" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="2.5 Expressions Discussions.docx" title="" />
+        <resource identifier="RES_CONTENT_1019065" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="2.5 Relational Operators Exercises - Copy (1).docx" title="" />
+        <resource identifier="RES_CONTENT_1019061" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Week 3 Friday Exercises with Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1019056" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Conditional Discussions Ex with Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1019057" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Practice Quiz 2 with Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1019048" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Basic Loops Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1019050" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="More Loop Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1019046" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Switch Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1019052" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Def Prog and Excep Handl Ex w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1019053" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Secure Coding Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1023548" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1024328" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Useful Bash Commands.docx" title="" />
+        <resource identifier="RES_CONTENT_1018103" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Bash Command Cheat Sheet.docx" title="" />
+        <resource identifier="RES_CONTENT_1018104" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Environment Variables in Bash.docx" title="" />
+        <resource identifier="RES_CONTENT_1017646" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Nano Editing Guide.docx" title="" />
+        <resource identifier="RES_CONTENT_1015618" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 Scripting.docx" title="" />
+        <resource identifier="RES_CONTENT_1017661" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Using grep and Regular Expressions.docx" title="" />
+        <resource identifier="RES_CONTENT_1024995" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1025574" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1024999" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 Cipher Introduction.docx" title="" />
+        <resource identifier="RES_CONTENT_1024996" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 ASCII.docx" title="" />
+        <resource identifier="RES_CONTENT_1025627" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="03 Frequency Analysis.docx" title="" />
+        <resource identifier="RES_CONTENT_1024997" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="03 Vigenère Cipher.docx" title="" />
+        <resource identifier="RES_CONTENT_1024998" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="04 Symmetric vs. Asymmetric Encryption.docx" title="" />
+        <resource identifier="RES_CONTENT_1025575" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Bash Commands Exercises 1 w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1025576" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Bash Scripting Exercises 1 w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1026125" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Symmetric Encryption Exercise 1 w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1026184" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1026187" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://www.youtube.com/watch?v=Hva8lsV2nTk" title="" />
+        <resource identifier="RES_CONTENT_1026640" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1027288" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 Vignere Cipher.docx" title="" />
+        <resource identifier="RES_CONTENT_1027289" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 Kasiski Method.docx" title="" />
+        <resource identifier="RES_CONTENT_1029169" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1028712" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1029171" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Decimal to Binary to Hexadecimal.pdf" title="" />
+        <resource identifier="RES_CONTENT_1028720" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="encrypted.png" title="" />
+        <resource identifier="RES_CONTENT_1029206" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 AES Overview.docx" title="" />
+        <resource identifier="RES_CONTENT_1029207" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 Basics of AES.docx" title="" />
+        <resource identifier="RES_CONTENT_1029208" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="03 Initial Transformation.docx" title="" />
+        <resource identifier="RES_CONTENT_1029201" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="04 AES Discussion Exercise 1.docx" title="" />
+        <resource identifier="RES_CONTENT_1029810" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="05 SubBytes Transformation.docx" title="" />
+        <resource identifier="RES_CONTENT_1029203" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="06 ShiftRows Transformation.docx" title="" />
+        <resource identifier="RES_CONTENT_1029204" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="07 MixColumns.docx" title="" />
+        <resource identifier="RES_CONTENT_1029205" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="08 AddRoundKey.docx" title="" />
+        <resource identifier="RES_CONTENT_1029818" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="09 Key Expansion.docx" title="" />
+        <resource identifier="RES_CONTENT_1029819" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="10 Initialization Vector.docx" title="" />
+        <resource identifier="RES_CONTENT_1030750" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1030751" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 Asymmetric Encryption.docx" title="" />
+        <resource identifier="RES_CONTENT_1031514" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 Asymmetric and Symmetric Encryption.docx" title="" />
+        <resource identifier="RES_CONTENT_1031454" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1031479" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 SHA.docx" title="" />
+        <resource identifier="RES_CONTENT_1032858" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 Digital Signature.pdf" title="" />
+        <resource identifier="RES_CONTENT_1032412" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="03 Message Authentication Code.docx" title="" />
+        <resource identifier="RES_CONTENT_1032859" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="04 Rainbow Table and Salting.pdf" title="" />
+        <resource identifier="RES_CONTENT_1032696" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1032697" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="AES Exercise Answers.pdf" title="" />
+        <resource identifier="RES_CONTENT_1032700" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 Asymmetric and Symmetric Encryption Answers.pdf" title="" />
+        <resource identifier="RES_CONTENT_1032701" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Initialization Vector Answers.pdf" title="" />
+        <resource identifier="RES_CONTENT_1032699" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="SHA Answers.pdf" title="" />
+        <resource identifier="RES_CONTENT_1032698" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Digital Signature Answers.pdf" title="" />
+        <resource identifier="RES_CONTENT_1034304" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1034309" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 How Secure Channels Are Implemented in Real Systems.docx" title="" />
+        <resource identifier="RES_CONTENT_1034310" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 TLS Module.docx" title="" />
+        <resource identifier="RES_CONTENT_1034306" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="03 Wireshark Installation.docx" title="" />
+        <resource identifier="RES_CONTENT_1034307" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="04 Labs - TLS.docx" title="" />
+        <resource identifier="RES_CONTENT_1034308" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="05 Java Cryptography Architecture.docx" title="" />
+        <resource identifier="RES_CONTENT_1041479" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1041480" type="webcontent" d2l_2p0:material_type="contentlink" d2l_2p0:link_target="_blank" href="https://aurora.campuslabs.com/eval-home/direct/3557306" title="" />
+        <resource identifier="RES_CONTENT_1042516" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="CSC 2810 Dec 5.pdf" title="" />
+        <resource identifier="RES_CONTENT_1042430" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1042435" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 2.5 Expressions Discussions.docx" title="" />
+        <resource identifier="RES_CONTENT_1042436" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 2.5 Relational Operators Exercises - Copy (1).docx" title="" />
+        <resource identifier="RES_CONTENT_1042437" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="03 Week 3 Friday Exercises with Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042438" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="04 Conditional Discussions Ex with Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042439" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="05 Practice Quiz 2 with Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042440" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="06 Basic Loops Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042441" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="07 More Loop Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042431" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="08 Switch Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042432" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="09 Def Prog and Excep Handl Ex w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042433" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="10 Secure Coding Exercises w answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042434" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="Midterm Review - Copy.docx" title="" />
+        <resource identifier="RES_CONTENT_1042442" type="webcontent" d2l_2p0:material_type="contentmodule" d2l_2p0:link_target="" href="" title="" />
+        <resource identifier="RES_CONTENT_1042445" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="01 Symmetric Encryption Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042452" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="02 Vigenere and Kasiski Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042447" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="03 AES Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042448" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="04 Initialization Vector Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042449" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="05 Asymmetric and Symmetric Encryption Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042450" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="06 SHA and Birthday Paradox Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042451" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="07 Digital Signature Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042453" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="08 Message Authentication Code Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042454" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="09 Rainbow Table and Salting Answers.docx" title="" />
+        <resource identifier="RES_CONTENT_1042466" type="webcontent" d2l_2p0:material_type="content" d2l_2p0:link_target="" href="CSC 2810 Dec 5 Review.pdf" title="" />
+        <resource identifier="res_syllabus" type="webcontent" d2l_2p0:material_type="d2lsyllabus" d2l_2p0:link_target="" href="syllabus_d2l.xml" title="" />
+        <resource identifier="res_question_library" type="webcontent" d2l_2p0:material_type="d2lquestionlibrary" d2l_2p0:link_target="" href="questiondb.xml" title="Question Library" />
+        <resource identifier="res_quiz_40219" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_40219.xml" title="Pretest" />
+        <resource identifier="res_quiz_40261" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_40261.xml" title="Install Lock Down Browser- Requires Respondus LockDown Browser" />
+        <resource identifier="res_quiz_40309" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_40309.xml" title="Quiz 1- Requires Respondus LockDown Browser" />
+        <resource identifier="res_quiz_40737" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_40737.xml" title="Quiz 2- Requires Respondus LockDown Browser" />
+        <resource identifier="res_quiz_41670" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_41670.xml" title="Approved make-up assessment- Requires Respondus LockDown Browser" />
+        <resource identifier="res_quiz_41694" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_41694.xml" title="Quiz 3- Requires Respondus LockDown Browser" />
+        <resource identifier="res_quiz_41938" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_41938.xml" title="Midterm- Requires Respondus LockDown Browser" />
+        <resource identifier="res_quiz_42128" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_42128.xml" title="After midterm review" />
+        <resource identifier="res_quiz_42253" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_42253.xml" title="Quiz 4- Requires Respondus LockDown Browser" />
+        <resource identifier="res_quiz_42593" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_42593.xml" title="Quiz 5- Requires Respondus LockDown Browser" />
+        <resource identifier="res_quiz_43193" type="webcontent" d2l_2p0:material_type="d2lquiz" d2l_2p0:link_target="" href="quiz_d2l_43193.xml" title="Final Exam- Requires Respondus LockDown Browser" />
+        <resource identifier="res_discuss_1" type="webcontent" d2l_2p0:material_type="d2ldiscussion" d2l_2p0:link_target="" href="discussion_d2l_1.xml" title="" />
+        <resource identifier="res_discuss_2" type="webcontent" d2l_2p0:material_type="d2ldiscussion" d2l_2p0:link_target="" href="discussion_d2l_2.xml" title="" />
+        <resource identifier="res_discuss_3" type="webcontent" d2l_2p0:material_type="d2ldiscussion" d2l_2p0:link_target="" href="discussion_d2l_3.xml" title="" />
+        <resource identifier="res_discuss_4" type="webcontent" d2l_2p0:material_type="d2ldiscussion" d2l_2p0:link_target="" href="discussion_d2l_4.xml" title="" />
+        <resource identifier="res_discuss_5" type="webcontent" d2l_2p0:material_type="d2ldiscussion" d2l_2p0:link_target="" href="discussion_d2l_5.xml" title="" />
+        <resource identifier="res_discuss_6" type="webcontent" d2l_2p0:material_type="d2ldiscussion" d2l_2p0:link_target="" href="discussion_d2l_6.xml" title="" />
+        <resource identifier="res_discuss_7" type="webcontent" d2l_2p0:material_type="d2ldiscussion" d2l_2p0:link_target="" href="discussion_d2l_7.xml" title="" />
+        <resource identifier="res_news" type="webcontent" d2l_2p0:material_type="d2lnews" d2l_2p0:link_target="" href="news_d2l.xml" title="" />
+        <resource identifier="res_dropbox" type="webcontent" d2l_2p0:material_type="d2ldropbox" d2l_2p0:link_target="" href="dropbox_d2l.xml" title="" />
+        <resource identifier="res_grades" type="webcontent" d2l_2p0:material_type="d2lgrades" d2l_2p0:link_target="" href="grades_d2l.xml" title="" />
+        <resource identifier="res_courseimage" type="webcontent" d2l_2p0:material_type="d2lcourseimage" d2l_2p0:link_target="" href="courseimage_d2l.xml" title="" />
+    </resources>
+</manifest>
